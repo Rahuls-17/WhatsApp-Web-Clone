@@ -1,7 +1,7 @@
 // src/api/messageApi.js
 import axios from "axios";
 
-const BASE_URL = "http://localhost:5000/api"; // change to deployed URL when hosting
+const BASE_URL = "https://whatsapp-web-clone-backend-da6k.onrender.com/api"; // change to deployed URL when hosting
 
 // Get all messages for a chat
 export const getMessages = async (chatId) => {
